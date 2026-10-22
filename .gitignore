@@ -1,0 +1,18 @@
+# Datos descargados desde PhysioNet (del orden de 1 GB)
+fantasia-database-1.0.0.zip
+datos_fantasia/
+*.dat
+*.hea
+
+# Python
+__pycache__/
+*.py[cod]
+env/
+venv/
+.venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# macOS
+.DS_Store
